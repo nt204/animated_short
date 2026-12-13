@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+out/
+.remotion/
+u1206-audio/tmp_beats/
+u1206-audio/tmp_vi/
+u1206-audio/*.mp3
+u1206-audio/*.wav
+.DS_Store
